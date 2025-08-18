@@ -1,0 +1,16 @@
+@import "tailwindcss";
+.key {
+  @apply bg-[var(--key-bg)] text-[var(--text-key-color)] rounded-lg py-4 text-3xl font-bold hover:opacity-80 transition-opacity shadow-[0_4px_0_var(--key-shadow)];
+}
+
+.key-del {
+  @apply bg-[var(--fun-key-bg)] text-white rounded-lg py-4 text-3xl font-bold hover:opacity-80 transition-opacity shadow-[0_4px_0_var(--fun-key-shadow)];
+}
+
+.key-reset {
+  @apply bg-[var(--fun-key-bg)] text-white rounded-lg py-4 text-3xl font-bold hover:opacity-80 transition-opacity shadow-[0_4px_0_var(--fun-key-shadow)];
+}
+
+.key-equal {
+  @apply bg-[var(--toggle-color)] text-[var(--text-equal-color)] rounded-lg py-4 text-3xl font-bold hover:opacity-80 transition-opacity shadow-[0_4px_0_var(--toggle-shadow)];
+}
